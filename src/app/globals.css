@@ -22,7 +22,8 @@
   --color-rose: var(--rose);
   --color-gold: var(--gold);
   --color-line: var(--line);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-source-sans);
+  --font-serif: var(--font-cormorant);
 }
 
 body {
