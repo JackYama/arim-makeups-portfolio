@@ -83,7 +83,7 @@ export default function Home() {
         <p className="mx-auto max-w-7xl px-6 py-4 text-center text-[10px] font-semibold uppercase tracking-[0.24em] text-wine md:px-10 md:text-xs">
           Fantasía <span className="px-3 text-gold">✳</span> Efectos
           especiales <span className="px-3 text-gold">✳</span> Maquillaje
-          creativo <span className="px-3 text-gold">✳</span> Cosplay
+          <span className="px-3 text-gold">✳</span> Cosplay
         </p>
       </div>
 

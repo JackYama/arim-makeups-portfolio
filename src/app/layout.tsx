@@ -20,11 +20,11 @@ export const metadata: Metadata = {
     template: "%s | Arim Makeups",
   },
   description:
-    "Portfolio de Arim Makeups: maquillaje creativo, cosplay y efectos especiales.",
+    "Portfolio de Arim Makeups: maquillaje, cosplay y efectos especiales.",
   openGraph: {
     title: "Arim Makeups | Maquillaje, caracterización y FX",
     description:
-      "Portfolio de Arim Makeups: maquillaje creativo, cosplay y efectos especiales.",
+      "Portfolio de Arim Makeups: maquillaje, cosplay y efectos especiales.",
     siteName: "Arim Makeups",
     locale: "es_ES",
     type: "website",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Arim Makeups | Maquillaje, caracterización y FX",
     description:
-      "Portfolio de Arim Makeups: maquillaje creativo, cosplay y efectos especiales.",
+      "Portfolio de Arim Makeups: maquillaje, cosplay y efectos especiales.",
   },
 };
 
